@@ -1,0 +1,26 @@
+# Nmap 7.92 scan initiated Sat Sep 27 07:21:15 2025 as: nmap -sC -sV -vv -oA billing 10.10.228.59
+Nmap scan report for 10.10.228.59
+Host is up, received reset ttl 63 (0.072s latency).
+Scanned at 2025-09-27 07:21:15 EEST for 10s
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE REASON         VERSION
+22/tcp   open  ssh     syn-ack ttl 63 OpenSSH 9.2p1 Debian 2+deb12u6 (protocol 2.0)
+| ssh-hostkey: 
+|   256 6b:60:b4:8b:e6:fc:7a:92:22:73:af:72:72:cb:f8:20 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBO2XVFvqLqShMEUeHpDvIocNy8WssC1ElLRnZgustPgITAOAx0bJGwkyHbTC8vVOceeCO6CN0/I5sdElY9BleM8=
+|   256 c3:4b:98:e8:91:32:11:8e:37:3a:cf:01:86:c7:68:8e (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKrg+W65tm3E22QhpwURzDSK+MnWbbH9BhIoY11M9j1x
+80/tcp   open  http    syn-ack ttl 63 Apache httpd 2.4.62 ((Debian))
+| http-robots.txt: 1 disallowed entry 
+|_/mbilling/
+| http-title:             MagnusBilling        
+|_Requested resource was http://10.10.228.59/mbilling/
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-server-header: Apache/2.4.62 (Debian)
+3306/tcp open  mysql   syn-ack ttl 63 MariaDB (unauthorized)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/bin/../share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Sep 27 07:21:25 2025 -- 1 IP address (1 host up) scanned in 10.96 seconds
