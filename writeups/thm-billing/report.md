@@ -152,33 +152,3 @@ Read the resulting file:
 ```bash
 cat /tmp/root.txt
 ```
-
----
-
-## 8 — Detection & mitigation (recommendations)
-
-**Immediate fixes (high priority)**
-
-- Remove `NOPASSWD` entries for service accounts where possible. Avoid allowing service accounts to run admin tools via sudo without password.
-
-- Restrict which users can run `fail2ban-client`. If some automation account legitimately needs it, restrict the exact allowed subcommands and/or wrap the tool in a secure, validated wrapper.
-
-- Protect Fail2Ban configuration (action scripts) with strict file permissions, and alert on modifications to `/etc/fail2ban/` or action files.
-
-**Additional hardening**
-
-- Fix the initial web application RCE (input validation, patch the vulnerable MagnusBilling instance).
-
-- Implement file integrity monitoring for critical config directories (e.g., `/etc`, `/var/www`) and alert on changes.
-
-- Audit `sudo` configuration: remove unnecessary `NOPASSWD` entries and log sudo invocations.
-
-- Apply network egress restrictions for service processes to limit reverse shell callbacks.
-
-**Detection**
-
-- Alert on unexpected use of `fail2ban-client set` commands, especially changes to `action*` settings.
-
-- Alert on bans of internal addresses (such as 127.0.0.1) or unusual ban patterns.
-
-- Monitor creation of unexpected files in `/tmp`, `/var/www`, or other sensitive directories.
