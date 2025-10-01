@@ -1,0 +1,4 @@
+/hmr_images          [36m (Status: 301)[0m [Size: 324][34m [--> http://10.10.195.73:1337/hmr_images/][0m
+/hmr_css             [36m (Status: 301)[0m [Size: 321][34m [--> http://10.10.195.73:1337/hmr_css/][0m
+/hmr_js              [36m (Status: 301)[0m [Size: 320][34m [--> http://10.10.195.73:1337/hmr_js/][0m
+/hmr_logs            [36m (Status: 301)[0m [Size: 322][34m [--> http://10.10.195.73:1337/hmr_logs/][0m

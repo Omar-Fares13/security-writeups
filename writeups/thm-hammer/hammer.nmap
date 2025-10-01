@@ -1,0 +1,18 @@
+# Nmap 7.92 scan initiated Wed Oct  1 08:40:22 2025 as: nmap -sC -vv -oA hammer sV 10.10.234.16
+Failed to resolve "sV".
+Nmap scan report for 10.10.234.16
+Host is up, received echo-reply ttl 63 (0.074s latency).
+Scanned at 2025-10-01 08:40:23 EEST for 4s
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE REASON
+22/tcp open  ssh     syn-ack ttl 63
+| ssh-hostkey: 
+|   3072 38:78:d0:c2:e1:f2:f8:a4:8e:f8:8b:87:3c:3b:c4:ef (RSA)
+| ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDaAvFIblEshbX9WLHpUSmTArp2IxzVhWxAxmLgaR8kqy77+NQ329sob5pFPWD1QxRLFPmJsfijUbk92TSeDhp3lhiA3tGo96c/B2TalD5/R840SQ/MJq4pOVUIU0dNqN0yekVi8axa6Chmsx4W7JVGUhY58az+xFgBMyTMzGpjVXW7NhTavYK6DV7hkSt5Vnps7PDVemTLs9DJseKAthA16RVOwEziFdqsxdgTnzr6fV79R3Yd8gP3g5/FW69hMlyfbe2+zCnNG8L2eiCu2Zdennd+MRgJg4CTcZkQjYHJbTWCYF8Mm9M3GdlvQsWzS2LEzEvOUzOpCGSex6hOLc44hyM/rwcG0fF+vNVjuRHDXo2ebab4PL/vm9PXPJsBZmUDtCJdobWcp046iDNQdaIezzHHWu7rMnvlgtwjrPA6YuJc9nXnDKic9nIsuaV+UYoPEdNgbE5wB29xn5tZ7UqSAde9fpMfyagVX+pmIkt1cPsTpMzvaOanQ9VC3SkiMZ8=
+|   256 b2:b1:ca:4e:8b:c9:17:79:53:5d:9a:23:83:c8:18:0f (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKRKlcpnHNtOg/OqSk8RbFkNZvs9fF2G6CYTbl2PW/ozEjAcwBCvNoLFdrBu+dBx4lc2ayzNuQYmUbylbXY5H2s=
+|   256 46:d8:89:05:45:3d:ca:6b:d2:d5:77:84:cc:3c:82:26 (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPcOJ5etYLuW+d6zkteBW9INYSMsez09lsh3Tz3ME/mR
+
+Read data files from: /usr/bin/../share/nmap
+# Nmap done at Wed Oct  1 08:40:27 2025 -- 1 IP address (1 host up) scanned in 4.93 seconds
