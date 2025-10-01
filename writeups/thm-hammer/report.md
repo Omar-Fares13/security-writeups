@@ -122,7 +122,7 @@ The password reset functionality implemented a 4-digit OTP system. Initial testi
 - Generate new session for each attempt
 - Bypass rate limits by trying the 8 OTPs for each session till we get a match
   
-  [bf-rotation-hammer.py](https://github.com/Omar-Fares13/security-writeups/tree/main/writeups/thm-hammer/bf-rotation-hammer.py)
+  [bf-rotation-hammer.py](https://github.com/Omar-Fares13/security-writeups/blob/main/writeups/thm-hammer/bf-hammer.py)
 
 **Method 2: IP spoofing** 
 
@@ -130,7 +130,7 @@ The password reset functionality implemented a 4-digit OTP system. Initial testi
 - Single session can handle ~1000 requests within 180-second timeout
 - So we write a script with 10 threads each handle 1000 different requests
   
-  [concurrent-x-forwarded-hammer.py](https://github.com/Omar-Fares13/security-writeups/tree/main/writeups/thm-hammer/bf-rotation-hammer.py)
+  [concurrent-x-forwarded-hammer.py](https://github.com/Omar-Fares13/security-writeups/blob/main/writeups/thm-hammer/x-forwarded.py)
 
 Both solution gave me a session but the second one is way more faster and guaranteed as the first solution took around 40 minutes of brute forcing.
 
